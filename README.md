@@ -1,3 +1,5 @@
+
+
 # GetHiPDA_Buy-Sell_News
 Get HiPDA forum Buy&amp;Sell News every few minutes
 
@@ -7,10 +9,11 @@ Get HiPDA forum Buy&amp;Sell News every few minutes
 
 程序的爬取时间是5分钟
 
+运行前需要在当前目录创建 config_get_post_time 文件（内容可为空）
+
 程序执行命令是
 
     python3 get_posts.py
-    
     
 本程序已经部署到[个人网站](http://finalsatan.com/)
 
